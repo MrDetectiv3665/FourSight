@@ -1,0 +1,16 @@
+[package]
+name = "foursight_native"
+version = "0.1.0"
+edition = "2021"
+
+# No dependencies on purpose: it must build offline with a plain
+# `cargo build --release` (Linux .so, Windows .dll).
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
