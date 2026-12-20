@@ -17,7 +17,7 @@
 Unlike traditional two-player chess engines that maximize raw material or centipawn advantage, FourSight optimizes directly for **expected final placement (1st–4th)** using a pairwise Bradley-Terry logistic model, multi-agent quiescence rules, and a parity-verified Rust search core that runs **~41x faster** than pure Python.
 
 ### Benchmarks & Track Record
-* **Tetrarch:** Consistently outperforms [Tetrarch][https://github.com/IchNukeDichWeg/Tetrarch] in head-to-head FFA matches at equal time controls.
+* **Tetrarch:** Consistently outperforms [Tetrarch](https://github.com/IchNukeDichWeg/Tetrarch) in head-to-head FFA matches at equal time controls.
 * **Fearsome Melee AI:** Capable of winning full 4-player FFA games against Fearsome-difficulty bots on Chess Melee (including comebacks from 20+ point deficits where only checkmate secures 1st place).
 * **Empirical Calibration:** Tuned and backtested against a corpus of **450+ strong human games** across Rapid, Blitz, Bullet, and Hyperbullet pools.
 
